@@ -7,7 +7,7 @@
 
 **COOP Cohort:** C671 
 
-[Slides](BHu_671_ExecSlides.pdf)
+[Slides](BHu_C671_ExecSlides.pdf)
 
 ---
 
