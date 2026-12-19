@@ -5,7 +5,9 @@
 
 **Course:** NYU SPS Accelerated Data Analytics
 
-**COOP Cohort:** C671  
+**COOP Cohort:** C671 
+
+[Slides](BHu_671_ExecSlides.pdf)
 
 ---
 
